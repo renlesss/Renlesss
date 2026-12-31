@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&color=D9482B&center=true&vCenter=true&width=600&lines=Hey%2C+I%E2%80%99m+Renless+%F0%9F%91%8B;I+love+games+and+build+software+tools;Games+released%3A+0.+No+bugs+reported.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&color=D9482B&center=true&vCenter=true&width=600&lines=Hey%2C+I%E2%80%99m+Renless;I+love+games+and+build+software+tools;Games+released%3A+0.+Bugs+reported%3A+0.)
 
 ## About Me
 
